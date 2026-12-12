@@ -1,0 +1,13 @@
+Breath recordings (all CC0 / public domain, from freesound.org):
+- in-*.mp3: "LongInhale.wav" by Joma86, https://freesound.org/people/Joma86/sounds/532864/ (natural 5.4s inhale; shorter cuts made by removing middle, no time-stretch)
+- out-*.mp3: "Breathing Out" by squareal, https://freesound.org/people/squareal/sounds/237376/ (natural 7.5s exhale; shorter cuts the same way)
+- puff.mp3: "Breath - Exhale 3" by Sadiquecat, https://freesound.org/people/Sadiquecat/sounds/818131/
+
+Ambience (all CC0, freesound.org; trimmed, loudness-matched and crossfaded into seamless loops):
+- amb-sea: "ocean waves 04" by rucisko, https://freesound.org/people/rucisko/sounds/583836/
+- amb-rain: "soft rain drops" by bruno.auzet, https://freesound.org/people/bruno.auzet/sounds/664162/
+- amb-rainforest: Amazon rainforest morning by felix.blume, https://freesound.org/people/felix.blume/sounds/676675/
+- amb-birds: "EarlySummerMorningBirds" by kvgarlic, https://freesound.org/people/kvgarlic/sounds/346713/
+- amb-stream: "Forest stream" by gadesound, https://freesound.org/people/gadesound/sounds/653597/
+- amb-chimes: "Wind Chime Symphony" by sophia_eastman, https://freesound.org/people/sophia_eastman/sounds/835128/
+- amb-whales: whale calls by RebekahDay (171945), muri_kuri (684188), davidou (88449) over a filtered sea bed

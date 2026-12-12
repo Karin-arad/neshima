@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://neshima.karin-arad.com/sitemap.xml
