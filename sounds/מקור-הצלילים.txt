@@ -1,7 +1,6 @@
-Breath recordings (all CC0 / public domain, from freesound.org):
-- in-*.mp3: "LongInhale.wav" by Joma86, https://freesound.org/people/Joma86/sounds/532864/ (natural 5.4s inhale; shorter cuts made by removing middle, no time-stretch)
-- out-*.mp3: "Breathing Out" by squareal, https://freesound.org/people/squareal/sounds/237376/ (natural 7.5s exhale; shorter cuts the same way)
-- puff.mp3: "Breath - Exhale 3" by Sadiquecat, https://freesound.org/people/Sadiquecat/sounds/818131/
+Breath sounds: all cut from Karin's own recordings (nose in, mouth in, nose out, mouth out). No downloaded breath clips are used.
+- nose-in-*, nose-out-*, mouth-in-*, mouth-out-*: breaths of 1.2 seconds and longer
+- k-*: short breaths (fast practices), cut to the exact length
 
 Ambience (all CC0, freesound.org; trimmed, loudness-matched and crossfaded into seamless loops):
 - amb-sea: "ocean waves 04" by rucisko, https://freesound.org/people/rucisko/sounds/583836/
